@@ -30,89 +30,26 @@ export const WORKSHEETS: Worksheet[] = [
 
 export const GAMES: Game[] = [
   { id: "g1", title: "Math Mountain", subject: "math", grade: "1-3", description: "Climb the mountain by solving addition and subtraction problems. Each correct answer helps you ascend!", type: "quiz", duration: "10 min", skills: ["mental math", "addition", "subtraction"] },
-  { id: "g2", title: "Fraction Forest", subject: "math", grade: "3-5", description: "Explore a magical forest while matching fractions, decimals, and visual representations.", type: "interactive", duration: "15 min", skills: ["fractions", "decimals", "visual recognition"] },
-  { id: "g3", title: "Word Wizard", subject: "reading", grade: "K-2", description: "Cast spelling spells by arranging letters to form words. Builds phonics and spelling skills.", type: "puzzle", duration: "10 min", skills: ["spelling", "phonics", "letter recognition"] },
-  { id: "g4", title: "Story Quest", subject: "reading", grade: "2-4", description: "An interactive reading adventure where choices shape the story. Tests comprehension.", type: "interactive", duration: "20 min", skills: ["reading comprehension", "decision making", "vocabulary"] },
-  { id: "g5", title: "Science Lab Dash", subject: "science", grade: "3-5", description: "Race through the lab identifying scientific tools, processes, and fun facts.", type: "quiz", duration: "10 min", skills: ["science vocabulary", "lab safety", "observation"] },
-  { id: "g6", title: "Planet Explorer", subject: "science", grade: "1-3", description: "Travel through the solar system learning fun facts about each planet.", type: "interactive", duration: "15 min", skills: ["solar system", "planets", "space"] },
-  { id: "g7", title: "History Heroes", subject: "history", grade: "3-6", description: "Match historical figures to their achievements in this fast-paced card game.", type: "flashcard", duration: "10 min", skills: ["historical knowledge", "memory", "matching"] },
-  { id: "g8", title: "Geo Genius", subject: "history", grade: "2-5", description: "Pin countries, capitals, and landmarks on an interactive world map.", type: "interactive", duration: "15 min", skills: ["geography", "map skills", "capitals"] },
-  { id: "g9", title: "Grammar Galaxy", subject: "writing", grade: "2-4", description: "Navigate through space by identifying nouns, verbs, adjectives, and more.", type: "quiz", duration: "10 min", skills: ["parts of speech", "grammar", "sentence structure"] },
-  { id: "g10", title: "Art Studio", subject: "art", grade: "K-5", description: "Create digital masterpieces with virtual brushes, colors, and stamps.", type: "interactive", duration: "20 min", skills: ["creativity", "color mixing", "fine motor"] },
-  { id: "g11", title: "Rhythm Rally", subject: "music", grade: "1-4", description: "Clap along to rhythm patterns and identify musical instruments by sound.", type: "puzzle", duration: "10 min", skills: ["rhythm", "instrument recognition", "listening"] },
-  { id: "g12", title: "Multiplication Bingo", subject: "math", grade: "3-5", description: "Classic bingo with a twist — solve multiplication problems to mark your card.", type: "quiz", duration: "15 min", skills: ["multiplication", "speed", "recall"] },
+  { id: "g2", title: "Fraction Forest", subject: "math", grade: "3-5", description: "Navigate the forest by comparing, adding, and simplifying fractions in this adventure game.", type: "adventure", duration: "15 min", skills: ["fractions", "comparison", "simplification"] },
+  { id: "g3", title: "Spelling Bee Challenge", subject: "reading", grade: "1-3", description: "Spell words correctly to earn honey for your hive. Listen to the word, then type it out!", type: "quiz", duration: "10 min", skills: ["spelling", "vocabulary", "listening"] },
+  { id: "g4", title: "Reading Galaxy", subject: "reading", grade: "2-4", description: "Travel through space by answering reading comprehension questions about short passages.", type: "adventure", duration: "15 min", skills: ["comprehension", "reading", "vocabulary"] },
+  { id: "g5", title: "Science Lab Explorer", subject: "science", grade: "2-5", description: "Conduct virtual experiments and learn about chemical reactions, physics, and biology.", type: "simulation", duration: "20 min", skills: ["experimentation", "observation", "scientific method"] },
+  { id: "g6", title: "History Quest", subject: "history", grade: "3-6", description: "Travel through time to complete historical challenges and learn about ancient civilizations.", type: "adventure", duration: "20 min", skills: ["history", "timeline", "critical thinking"] },
+  { id: "g7", title: "Grammar Ninja", subject: "writing", grade: "2-5", description: "Slice through sentences identifying nouns, verbs, adjectives, and more in this fast-paced game.", type: "quiz", duration: "10 min", skills: ["grammar", "parts of speech", "sentence structure"] },
+  { id: "g8", title: "Art Studio", subject: "art", grade: "K-5", description: "Create digital masterpieces with virtual brushes, colors, and stamps. No cleanup needed!", type: "creative", duration: "15 min", skills: ["creativity", "color", "fine motor"] },
+  { id: "g9", title: "Music Match", subject: "music", grade: "1-4", description: "Match musical notes to their sounds and positions on the staff in this memory game.", type: "quiz", duration: "10 min", skills: ["note recognition", "ear training", "memory"] },
+  { id: "g10", title: "Word Wizard", subject: "reading", grade: "K-2", description: "Build words from letters and sounds in this magical phonics adventure.", type: "adventure", duration: "10 min", skills: ["phonics", "word building", "letter sounds"] },
 ];
 
 export const LESSON_PLANS: LessonPlan[] = [
-  {
-    id: "lp1", title: "Introduction to Fractions", subject: "math", grade: "3-4", duration: "45 min",
-    description: "A hands-on lesson introducing fractions using visual models and real-world examples.",
-    objectives: ["Understand that fractions represent parts of a whole", "Identify numerator and denominator", "Compare fractions with like denominators", "Represent fractions using visual models"],
-    materials: ["Fraction circles or paper plates", "Colored pencils or markers", "Worksheet: Fraction Fundamentals", "Play-doh or clay (optional)"],
-    steps: [
-      { order: 1, title: "Hook: Pizza Time!", description: "Show a pizza divided into slices. Ask: 'If I eat 1 slice out of 8, how much did I eat?' Introduce the idea of parts of a whole.", duration: "5 min" },
-      { order: 2, title: "Direct Instruction", description: "Define fractions: numerator (top) = parts we have, denominator (bottom) = total parts. Draw examples on the board/paper.", duration: "10 min" },
-      { order: 3, title: "Hands-On Activity", description: "Give each child fraction circles or paper plates. Have them fold/cut to show 1/2, 1/4, and 1/8. Color each piece a different color.", duration: "15 min" },
-      { order: 4, title: "Guided Practice", description: "Complete the Fraction Fundamentals worksheet together. Work through the first 3 problems as a team.", duration: "10 min" },
-      { order: 5, title: "Check for Understanding", description: "Quick quiz: hold up fraction cards, have the child write the fraction on a whiteboard. Review any missed ones.", duration: "5 min" },
-    ],
-    assessment: "Child can correctly identify and write fractions for 4 out of 5 visual models on the exit ticket.",
-  },
-  {
-    id: "lp2", title: "Phonics: Blends Bootcamp", subject: "reading", grade: "K-1", duration: "30 min",
-    description: "An energetic lesson introducing consonant blends (bl, br, cl, cr, dr, fr, gr, pl, pr, tr) through movement and games.",
-    objectives: ["Identify and pronounce common consonant blends", "Blend individual sounds to read words", "Sort words by their beginning blend"],
-    materials: ["Blends flashcards", "Whiteboard and markers", "Worksheet: Phonics Blends & Digraphs", "Small objects or picture cards"],
-    steps: [
-      { order: 1, title: "Sound Warm-Up", description: "Sing the alphabet song, then practice individual consonant sounds. Ask: 'What sound does B make? What about L? Now let's put them together — BL!'", duration: "5 min" },
-      { order: 2, title: "Introduce Blends", description: "Show flashcards for bl, br, cl, cr. Say each blend slowly, have child repeat. Give example words: blue, bread, clock, crab.", duration: "8 min" },
-      { order: 3, title: "Blend Sorting Game", description: "Place picture cards around the room. Call out a blend — the child runs to find a picture that starts with that blend.", duration: "10 min" },
-      { order: 4, title: "Worksheet Practice", description: "Complete the Phonics Blends worksheet. Help the child sound out each word before writing.", duration: "7 min" },
-    ],
-    assessment: "Child can correctly identify and pronounce at least 6 out of 8 common blends when shown flashcards.",
-  },
-  {
-    id: "lp3", title: "Plant Life Cycles", subject: "science", grade: "1-3", duration: "40 min",
-    description: "Explore how plants grow from seeds to full plants through observation, diagrams, and a hands-on planting activity.",
-    objectives: ["Describe the stages of a plant's life cycle", "Identify what plants need to grow", "Plant and care for a seed", "Record observations in a journal"],
-    materials: ["Bean seeds (quick-growing)", "Small pots or cups with soil", "Water spray bottle", "Worksheet: Life Science Plants & Animals", "Magnifying glass", "Journal or notebook"],
-    steps: [
-      { order: 1, title: "Wonder Question", description: "Hold up a bean seed. Ask: 'How can this tiny thing become a huge plant? What does it need?' Write down predictions.", duration: "5 min" },
-      { order: 2, title: "Life Cycle Diagram", description: "Draw and label the 4 stages: seed → sprout → seedling → adult plant. Have the child copy and color the diagram.", duration: "10 min" },
-      { order: 3, title: "Planting Activity", description: "Help the child plant a bean seed in a clear cup (against the side so they can see roots grow). Water it and place in sunlight.", duration: "10 min" },
-      { order: 4, title: "Observation Journal", description: "Create a 'Plant Tracker' page. Draw what the seed looks like today. Write: 'Day 1 — I planted my seed. It needs sun and water.'", duration: "10 min" },
-      { order: 5, title: "Wrap-Up", description: "Review the life cycle. Ask: 'What will happen first? Then what?' Set a daily watering schedule.", duration: "5 min" },
-    ],
-    assessment: "Child can sequence the 4 stages of a plant life cycle correctly and explain two things plants need to grow.",
-  },
-  {
-    id: "lp4", title: "Creative Storytelling", subject: "writing", grade: "2-4", duration: "45 min",
-    description: "Unlock imagination through story structure — characters, setting, problem, and solution — culminating in an original short story.",
-    objectives: ["Identify the key elements of a story", "Create a unique character and setting", "Write a story with a clear beginning, middle, and end", "Use descriptive language"],
-    materials: ["Story starter cards", "Blank paper or journal", "Pencils and colored pencils", "Worksheet: Creative Writing Story Starters", "Stickers or stamps for illustration"],
-    steps: [
-      { order: 1, title: "Story Circle", description: "Read a very short story aloud. Ask: 'Who was in it? Where did it happen? What went wrong? How did it end?' List the four elements.", duration: "8 min" },
-      { order: 2, title: "Character Creator", description: "Have the child invent a character. Draw them, give them a name, a special power or talent, and one funny habit.", duration: "10 min" },
-      { order: 3, title: "Setting & Problem", description: "Choose a setting from the story starter cards. Decide: what problem does the character face? Brainstorm 3 possible solutions.", duration: "10 min" },
-      { order: 4, title: "Write the Story", description: "Using the Story Starters worksheet, write the story: beginning (introduce character + setting), middle (the problem), end (how it's solved).", duration: "12 min" },
-      { order: 5, title: "Author's Chair", description: "Have the child read their story aloud. Celebrate with a 'Published Author' sticker. Ask one 'I wonder' question.", duration: "5 min" },
-    ],
-    assessment: "Child's story includes at least 3 of 4 story elements (character, setting, problem, solution) and has a clear beginning, middle, and end.",
-  },
-  {
-    id: "lp5", title: "American Revolution: Causes & Effects", subject: "history", grade: "4-6", duration: "50 min",
-    description: "Explore the key events that led to the American Revolution and its lasting impact on the United States.",
-    objectives: ["Identify 3 major causes of the American Revolution", "Understand the role of key figures", "Explain how the Revolution shaped American government", "Analyze primary source excerpts"],
-    materials: ["Timeline handout", "Primary source excerpts (Declaration of Independence)", "Worksheet: American History Founding Fathers", "Map of the 13 colonies"],
-    steps: [
-      { order: 1, title: "Timeline Introduction", description: "Present a visual timeline from 1765-1783. Key events: Stamp Act, Boston Tea Party, Declaration, Battle of Yorktown.", duration: "10 min" },
-      { order: 2, title: "Causes Discussion", description: "Discuss 'taxation without representation.' Ask: 'How would you feel if someone made rules for you but you had no say?'", duration: "10 min" },
-      { order: 3, title: "Founding Fathers", description: "Introduce Washington, Jefferson, Franklin, Adams. Read short biographies. Child picks one to research further.", duration: "12 min" },
-      { order: 4, title: "Primary Source Analysis", description: "Read the opening of the Declaration of Independence together. Discuss: 'What does it say about rights?'", duration: "10 min" },
-      { order: 5, title: "Worksheet & Review", description: "Complete the Founding Fathers worksheet. Review: name 3 causes and 2 effects of the Revolution.", duration: "8 min" },
-    ],
-    assessment: "Child can list 3 causes of the American Revolution and explain the concept of 'taxation without representation' in their own words.",
-  },
+  { id: "lp1", title: "Introduction to Addition", subject: "math", grade: "1", duration: "45 min", objectives: ["Understand addition as combining groups", "Add numbers within 10 using objects", "Write addition equations"], materials: ["Counting blocks", "Number line poster", "Worksheet pack"], activities: [{ name: "Warm-up", duration: "5 min", description: "Count objects around the room together" }, { name: "Direct Instruction", duration: "15 min", description: "Demonstrate addition using blocks on the number line" }, { name: "Guided Practice", duration: "10 min", description: "Work through example problems together" }, { name: "Independent Practice", duration: "10 min", description: "Students complete addition worksheet" }, { name: "Wrap-up", duration: "5 min", description: "Review key concepts and check understanding" }], assessment: "Students will correctly solve 8/10 addition problems on the exit ticket", standards: ["CCSS.MATH.CONTENT.1.OA.A.1"], tips: ["Use real objects like toys or snacks for engagement", "Praise effort, not just correct answers"] },
+  { id: "lp2", title: "Phonics: Short Vowel Sounds", subject: "reading", grade: "K", duration: "30 min", objectives: ["Identify short vowel sounds in words", "Blend short vowel CVC words", "Read simple short vowel sentences"], materials: ["Vowel sound cards", "Picture cards", "Whiteboard and markers"], activities: [{ name: "Sound Warm-up", duration: "5 min", description: "Sing the vowel song and practice each sound" }, { name: "Direct Instruction", duration: "10 min", description: "Introduce each short vowel with picture cards" }, { name: "Blending Practice", duration: "10 min", description: "Blend CVC words using sound cards" }, { name: "Reading Time", duration: "5 min", description: "Read a short vowel decodable book together" }], assessment: "Student can correctly identify short vowel sounds in 8/10 words", standards: ["CCSS.ELA-LITERACY.RF.K.3.B"], tips: ["Make it multisensory — sky-write letters, tap sounds", "Keep it playful with songs and games"] },
+  { id: "lp3", title: "Plant Life Cycles", subject: "science", grade: "2", duration: "60 min", objectives: ["Describe the stages of a plant's life cycle", "Identify what plants need to grow", "Plant and care for a seed"], materials: ["Bean seeds", "Paper cups", "Soil", "Water", "Plant life cycle chart"], activities: [{ name: "Hook", duration: "5 min", description: "Show a time-lapse video of a seed growing into a plant" }, { name: "Direct Instruction", duration: "15 min", description: "Teach the four stages: seed, sprout, seedling, adult plant" }, { name: "Hands-on Activity", duration: "20 min", description: "Each student plants a bean seed in a cup and labels it" }, { name: "Journal Entry", duration: "10 min", description: "Draw and label the plant life cycle in science journal" }, { name: "Wrap-up", duration: "10 min", description: "Discuss what plants need to survive and set up observation schedule" }], assessment: "Student can sequence the four stages of the plant life cycle correctly", standards: ["NGSS.2-LS2-1"], tips: ["Place cups by a sunny window for best growth", "Use the observation journal daily for 2 weeks"] },
+  { id: "lp4", title: "Exploring Fractions", subject: "math", grade: "3", duration: "50 min", objectives: ["Understand fractions as equal parts of a whole", "Identify and write fractions", "Compare fractions with like denominators"], materials: ["Fraction circles", "Paper strips", "Fraction worksheets", "Markers"], activities: [{ name: "Warm-up", duration: "5 min", description: "Divide a paper strip into equal parts — discuss 'fair shares'" }, { name: "Direct Instruction", duration: "15 min", description: "Introduce numerator and denominator using fraction circles" }, { name: "Guided Practice", duration: "10 min", description: "Work through fraction identification together" }, { name: "Partner Work", duration: "10 min", description: "Students compare fractions using visual models" }, { name: "Exit Ticket", duration: "10 min", description: "Draw and label fractions, compare two fractions" }], assessment: "Student correctly identifies and compares fractions on exit ticket (7/10)", standards: ["CCSS.MATH.CONTENT.3.NF.A.1", "CCSS.MATH.CONTENT.3.NF.A.3.D"], tips: ["Use food (pizza, chocolate bars) for high engagement", "Let students fold paper to discover equivalence"] },
+  { id: "lp5", title: "American Symbols & Landmarks", subject: "history", grade: "1-2", duration: "40 min", objectives: ["Identify key American symbols (flag, bald eagle, Statue of Liberty)", "Understand what each symbol represents", "Create a symbol of their own"], materials: ["Pictures of American symbols", "Construction paper", "Crayons", "US map"], activities: [{ name: "Opening Discussion", duration: "5 min", description: "Ask: What makes something a symbol? Show examples from daily life" }, { name: "Symbol Tour", duration: "15 min", description: "Present each American symbol with its history and meaning" }, { name: "Symbol Craft", duration: "15 min", description: "Students create their own symbol representing their family or classroom" }, { name: "Share & Tell", duration: "5 min", description: "Students present their symbols and explain their meaning" }], assessment: "Student can name at least 3 American symbols and what they represent", standards: ["NCSS.D2.CIV.7.K-2"], tips: ["Bring in a small flag or replica landmark for show-and-tell", "Connect symbols to students' lives for deeper meaning"] },
+  { id: "lp6", title: "Creative Story Writing", subject: "writing", grade: "3-4", duration: "55 min", objectives: ["Plan a story with beginning, middle, and end", "Use descriptive language to bring characters to life", "Write a complete short story"], materials: ["Story planning template", "Thesaurus", "Publishing paper", "Illustration materials"], activities: [{ name: "Mentor Text", duration: "10 min", description: "Read a short picture book and identify story elements" }, { name: "Brainstorming", duration: "10 min", description: "Use the planning template to map out characters, setting, and plot" }, { name: "First Draft", duration: "20 min", description: "Write the story focusing on getting ideas down" }, { name: "Peer Share", duration: "10 min", description: "Partner up and share stories with positive feedback" }, { name: "Illustration", duration: "5 min", description: "Draw a cover illustration for the story" }], assessment: "Story includes at least 3 paragraphs with clear beginning, middle, and end", standards: ["CCSS.ELA-LITERACY.W.3.3", "CCSS.ELA-LITERACY.W.3.4"], tips: ["Let students choose their own topic for buy-in", "Use 'magic wand' editing — fix one thing at a time"] },
+  { id: "lp7", title: "Water Cycle Discovery", subject: "science", grade: "3-4", duration: "50 min", objectives: ["Describe the four stages of the water cycle", "Explain how the water cycle works in nature", "Create a model of the water cycle"], materials: ["Ziploc bags", "Water", "Blue food coloring", "Tape", "Water cycle diagram"], activities: [{ name: "KWL Chart", duration: "5 min", description: "Fill in 'What I Know' and 'What I Want to Know' about water" }, { name: "Direct Instruction", duration: "15 min", description: "Teach evaporation, condensation, precipitation, collection with diagrams" }, { name: "Hands-on Lab", duration: "20 min", description: "Create a water cycle in a bag — tape to window and observe" }, { name: "Journal & Review", duration: "10 min", description: "Draw and label the water cycle, fill in 'What I Learned'" }], assessment: "Student correctly labels all four stages of the water cycle on a diagram", standards: ["NGSS.4-ESS2-1"], tips: ["Place bags in a sunny window for faster evaporation", "Check bags every hour and record observations"] },
+  { id: "lp8", title: "Color Mixing Art", subject: "art", grade: "K-2", duration: "35 min", objectives: ["Identify primary colors (red, blue, yellow)", "Mix primary colors to make secondary colors", "Create a color wheel artwork"], materials: ["Tempera paint (red, blue, yellow)", "Paintbrushes", "Paper plates", "Water cups", "Color wheel template"], activities: [{ name: "Color Hunt", duration: "5 min", description: "Find objects of each primary color around the room" }, { name: "Color Mixing Demo", duration: "10 min", description: "Demonstrate mixing red+blue=purple, blue+yellow=green, red+yellow=orange" }, { name: "Art Time", duration: "15 min", description: "Students paint their own color wheel using primary and secondary colors" }, { name: "Gallery Walk", duration: "5 min", description: "Display artwork and discuss color discoveries" }], assessment: "Student correctly mixes and identifies all three secondary colors", standards: ["VA:Cr1.1.Ka"], tips: ["Cover surfaces — this one gets messy!", "Use aprons or old t-shirts for smocks"] },
 ];
 
 export const MILESTONES: Milestone[] = [
@@ -128,22 +65,13 @@ export const MILESTONES: Milestone[] = [
   { id: "m10", subject: "math", title: "Understood fraction equivalence", completed: false, grade: "3-4" },
 ];
 
-export function getSubject(id: Subject): SubjectInfo | undefined {
-  return SUBJECTS.find(s => s.id === id);
-}
-
-export function getWorksheetsBySubject(subject: Subject): Worksheet[] {
-  return WORKSHEETS.filter(w => w.subject === subject);
-}
-
-export function getGamesBySubject(subject: Subject): Game[] {
-  return GAMES.filter(g => g.subject === subject);
-}
-
-export function getLessonPlansBySubject(subject: Subject): LessonPlan[] {
-  return LESSON_PLANS.filter(lp => lp.subject === subject);
-}
-
 export function getMilestonesBySubject(subject: Subject): Milestone[] {
   return MILESTONES.filter(m => m.subject === subject);
 }
+
+// Aliased re-exports for pages that import these names
+export const subjects = SUBJECTS;
+export const featuredWorksheets = WORKSHEETS;
+export const featuredGames = GAMES;
+export const featuredLessons = LESSON_PLANS;
+export const weeklyMilestones = MILESTONES;
