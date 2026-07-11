@@ -1,13 +1,22 @@
 {
-  "updatedAt": "2026-07-10T22:05:19.874Z",
+  "updatedAt": "2026-07-11T00:15:31.730Z",
   "framework": "Next.js",
   "dbModels": [],
   "apiRoutes": [],
   "pages": [
-    "app/page.tsx"
+    "app/games/page.tsx",
+    "app/lesson-plans/page.tsx",
+    "app/page.tsx",
+    "app/subjects/[subject]/page.tsx",
+    "app/worksheets/page.tsx"
   ],
   "components": [
     "app/layout.tsx",
+    "components/features/game-card.tsx",
+    "components/features/lesson-plan-card.tsx",
+    "components/features/milestone-tracker.tsx",
+    "components/features/subject-card.tsx",
+    "components/features/worksheet-card.tsx",
     "components/layout/app-shell.tsx",
     "components/layout/container.tsx",
     "components/layout/page-header.tsx",
@@ -44,5 +53,5 @@
     "tailwindcss",
     "typescript"
   ],
-  "fileCount": 32
+  "fileCount": 45
 }
